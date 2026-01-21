@@ -1,0 +1,462 @@
+/* -------------------- VARIABLES -------------------- */
+
+:root{
+    --main-color: #4488ee;
+    --secondary-color: #e2eaff;
+    --font-color: #18233f;
+}
+
+/* -------------------- GLOBAL STYLES -------------------- */
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Montserrat';
+
+    background-color: var(--secondary-color);
+    color: #101632dd;
+}
+
+body, div, ul, nav, header, footer, a, li, label {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+/* -------------------- HEADER -------------------- */
+
+.Header{
+    background-color: #fff;
+
+    width: 100%;
+    height: auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 6px;
+
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.Header__Checkbox{
+    display: none;
+}
+
+.Header__Logo{
+    height: 60px;
+}
+
+.Header__Open-Nav-Button{
+    color: var(--main-color);
+    
+    font-size: 3rem;
+    font-weight: 600;
+    
+    cursor: pointer;
+}
+
+.Header__Nav{
+    display: none;
+    background-color: #fff;
+
+    width: 100%;
+    height: 100vh;
+    
+    flex-direction: column;
+    justify-content: center;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+
+    text-align: center;
+}
+
+.Header__Checkbox:checked ~ .Header__Nav{
+    display: flex;
+}
+
+.Header__Nav-Link{
+    display: block;
+
+    font-size: 1.5rem;
+    color: var(--main-color);
+
+    padding: 12px 0;
+    letter-spacing: .2rem;
+
+    border-bottom: 1px solid #7773;
+}
+
+.Header__Nav-Link:hover{
+    background-color: var(--secondary-color);
+}
+
+
+/* -------------------- HEADER QUERIES -------------------- */
+
+@media screen and (min-width: 600px){
+
+    .Header{
+        height: 72px;
+    }
+
+    .Header__Open-Nav-Button{
+        display: none;
+    }
+
+    .Header__Logo{
+        position: absolute;
+        
+        z-index: 1;
+    }
+
+    .Header__Nav{
+        display: flex;
+
+        position: static;
+        z-index: 0;
+        
+        height: auto;
+
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .Header__Nav-Item{
+        display: inline-block;
+    }
+
+    .Header__Nav-Link{
+        font-size: 1.2rem;
+        padding: 12px 12px;
+        border: none;
+
+        border-radius: 8px;
+    }
+
+}
+
+/* -------------------- HEADER ENDS -------------------- */
+
+/* -------------------- PROFILE SECTION -------------------- */
+
+.Shark__Wrapper{
+    display: flex;
+    flex-direction: column;
+    
+    background-color: #fff;
+
+    max-width: 850px;
+    margin: auto;
+}
+
+.Shark__Img{
+    width: 100%;
+}
+    
+.Shark__Info-Container{
+    padding: 0 12px 6px;
+
+    max-width: 600px;
+    margin: auto;
+}
+
+h1{
+    text-align: center;
+    color: var(--main-color);
+}
+
+.Shark__Description-Text{
+    text-align: justify;
+}
+
+.Shark__Skills-Title{
+    color: var(--main-color);
+}
+
+.Shark__Skill{
+    display: flex;
+    align-items: center;
+}
+
+.Shark__Skill:last-child{
+    margin-bottom: 12px;
+}
+
+.Load-Bar{
+    width: 60%;
+    
+    border: 2px solid #48e;
+    border-radius: 8px;
+    padding: 2px;
+
+    color: #fff;
+    margin: 4px;
+}
+
+.Load-Bar__Bar{
+    background-color: #48e;
+    
+    border-radius: 4px;
+    padding: 4px 6px;
+}
+
+.bar--97{
+    width: 97%;
+}
+
+.bar--85{
+    width: 85%;
+}
+
+.bar--90{
+    width: 90%;
+}
+
+.Shark__Skill-Name{
+    margin-left: 4px;
+}
+
+/* -------------------- PROFILE QUERIES -------------------- */
+
+@media screen and (min-width: 750px){
+
+    .Shark{
+        padding: 24px;
+    }
+
+    .Shark__Wrapper{
+        flex-direction: row;
+        height: 80vh;
+
+        border-radius: 8px;
+    }
+
+    .Shark__Img-Container{
+        flex-basis: 1800px;
+        
+        min-width: 430px;
+    }
+
+    .Shark__Img{
+        height: 100%;
+        object-fit: right;
+
+        border-radius: 8px 0 0 8px;
+    }
+
+}
+
+/* -------------------- PROFILE ENDS --------------------*/
+
+/* -------------------- SHARK IMAGES GALLERY SECTION -------------------- */
+
+.Gallery{
+    background-color: #18233f;
+    color: #fff;
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Gallery__Title{
+    letter-spacing: 0.4rem;
+}
+
+.Gallery__Shark-Container{
+    display: grid;
+    grid-template-columns: 1fr;
+
+    width: 100%;
+
+    gap: 12px;
+    padding: 12px;
+    
+    height: 90vh;
+
+    margin-bottom: 10px;
+}
+
+.Gallery__Shark-Img{
+    background-image: linear-gradient(#0009, #0009), url("../Assets/Gallery-BG.jpg");
+    
+    background-size: cover;
+    background-position: top;
+
+    /* CENTRAR CONTENIDO */ 
+    display: grid;
+    place-content: center;
+}
+
+.Gallery__Shark-Img:hover{
+    opacity: 0.8;
+    outline: 1px solid #fff;
+}
+
+.Gallery__Name{
+    text-align: center;
+    font-size: 1.2rem;
+    letter-spacing: 0.6rem;
+}
+
+/* -------------------- SHARK IMAGES GALLERY QUERIES --------------------*/
+
+@media screen and (min-width: 550px){
+
+    .Gallery__Shark-Container{
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+
+        max-width: 750px;
+    }
+
+    .Gallery__Shark-Img:first-child{
+        grid-column: span 2;
+        grid-row: span 2;
+        background-position: top;
+    }
+
+    .Gallery__Shark-Img:last-child{
+        grid-column: span 4;
+        grid-row: span 2;
+    }
+
+}
+
+/* -------------------- SHARK IMAGES GALLERY ENDS --------------------*/
+
+/* -------------------- CONTACT SECTION -------------------- */
+
+.Form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-height: 50vh;
+
+    padding-bottom: 12px;
+
+    padding: 0 12px 24px;
+
+    margin: 24px 0;
+}
+
+.Form__Title{
+    letter-spacing: 0.3rem;
+    margin: 0 0 20px;
+}
+
+.Form__Form{
+    display: grid;
+    grid-template-columns: 1fr;
+
+    gap: 16px;
+
+    width: 100%;
+    justify-items: center;
+
+    padding: 12px;
+
+    max-width: 600px;
+}
+
+.Form__Input-Container{
+    width: 80%;
+    max-width: 500px;
+}
+
+.Form__Input-Container input{
+    display: block;
+    width: 100%;
+
+    padding: 6px;
+    margin-top: 2px;
+}
+
+.Form__Input-Container textarea{
+    display: block;
+    
+    width: 100%;
+    height: 5rem;
+
+    font-family: inherit;
+
+    resize: none;
+    margin-top: 2px;
+    padding: 6px;
+}
+
+.Form__Submit-Button{
+    background-color: var(--main-color);
+    color: #fff;
+
+    border: none;
+    padding: 12px;
+
+    width: 110px;
+}
+
+.Form__Submit-Button:hover{
+    background-color: #3366cc;
+    cursor: pointer;
+}
+
+/* -------------------- CONTACT QUERIES --------------------*/
+
+@media screen and (min-width: 450px){
+
+    .Form__Form{
+        grid-template-columns: 1fr 1fr;
+        
+        padding: 32px 0;
+        box-shadow: 1px 1px 16px #0003;
+        border-radius: 8px;
+    }
+
+    .Form__Input-Container:nth-child(1){
+        justify-self: end;
+    }
+
+    .Form__Input-Container:nth-child(2){
+        justify-self: start;
+    }
+
+    .Form__Input-Container:nth-child(3){
+        grid-column: span 2;
+    }
+
+    .Form__Input-Container:nth-child(4){
+        grid-column: span 2;
+    }
+
+    .Form__Submit-Button{
+        grid-column: span 2;
+    }
+    
+}
+
+/* -------------------- CONTACT ENDS --------------------*/
+
+/* -------------------- FOOTER SECTION -------------------- */
+
+footer p{
+    text-align: center;
+    padding: 12px;
+    background-color: #18233f;
+    color: #fff;
+    margin: 0;
+}
+
+/* -------------------- FOOTER ENDS --------------------*/

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharks</title>
+    <link rel="stylesheet" href="Styles/styles.css">
+</head>
+<body>
+    
+    <!-- HEADER (NAV) -->
+
+    <header class="Header">
+
+        <input type="checkbox" class="Header__Checkbox" id="Open-Menu">
+        
+        <img src="Assets/Shark-Logo.png" alt="Shark Logo" class="Header__Logo">
+
+        <label for="Open-Menu" class="Header__Open-Nav-Button" role="button">=</label>
+
+        <nav class="Header__Nav">
+            
+            <ul class="Header__Nav-List">
+                <li class="Header__Nav-Item"> 
+                    <a href="#Shark" class="Header__Nav-Link">About</a> 
+                </li>
+                <li class="Header__Nav-Item"> 
+                    <a href="#Gallery" class="Header__Nav-Link">Gallery</a> 
+                </li>
+                <li class="Header__Nav-Item"> 
+                    <a href="#Form" class="Header__Nav-Link">Contact</a> 
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- PROFILE SECTION -->
+
+    <main class="Shark" id="Shark">
+        <div class="Shark__Wrapper">
+
+            <picture class="Shark__Img-Container">
+                <source media="(max-width: 749px)" srcset="Assets/Shark-Mobile.jpg">
+                <img src="Assets/Shark-Desk.jpg" alt="Shark" class="Shark__Img">
+            </picture>
+
+            <div class="Shark__Info-Container">
+                <div class="Shark__Data">
+                    <div class="Shark__Description">
+                        <h1>Shark</h1>
+                        <p class="Shark__Description-Text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores itaque temporibus inventore, rem illum omnis accusamus tempora eligendi esse officia magnam perspiciatis, fugiat neque. Corporis harum facilis quis cum distinctio?
+                        </p>
+                    </div>
+                    <div class="Shark__Skills-Container">
+                        <h2 class="Shark__Skills-Title">SKILLS</h2>
+                        <ul>
+                            
+                            <li class="Shark__Skill">
+                                <div class="Load-Bar">
+                                    <div class="Load-Bar__Bar bar--97">97%</div>
+                                </div>
+                                <span class="Shark__Skill-Name">Swimming</span>
+                            </li>
+
+                            <li class="Shark__Skill">
+                                <div class="Load-Bar">
+                                    <div class="Load-Bar__Bar bar--85">85%</div>
+                                </div>
+                                <span class="Shark__Skill-Name">Hunting</span>
+                            </li>
+
+                            <li class="Shark__Skill">
+                                <div class="Load-Bar">
+                                    <div class="Load-Bar__Bar bar--90">90%</div>
+                                </div>
+                                <span class="Shark__Skill-Name">Camouflage</span>
+                            </li>
+                            
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- GALLERY SECTION -->
+
+    <section class="Gallery" id="Gallery">
+        <h2 class="Gallery__Title">Gallery</h2>
+        <div class="Gallery__Shark-Container">
+
+            <div class="Gallery__Shark-Img">
+                <h2 class="Gallery__Name">Shark</h2>
+            </div>
+
+            <div class="Gallery__Shark-Img">
+                <h2 class="Gallery__Name">Shark</h2>
+            </div>
+
+            <div class="Gallery__Shark-Img">
+                <h2 class="Gallery__Name">Shark</h2>
+            </div>
+
+            <div class="Gallery__Shark-Img">
+                <h2 class="Gallery__Name">Shark</h2>
+            </div>
+
+            <div class="Gallery__Shark-Img">
+                <h2 class="Gallery__Name">Shark</h2>
+            </div>
+
+            <div class="Gallery__Shark-Img">
+                <h2 class="Gallery__Name">Shark</h2>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+
+    <section class="Form" id="Form">
+        
+        <h2 class="Form__Title">Contact</h2>
+
+        <form action="" class="Form__Form">
+            
+            <div class="Form__Input-Container">
+                <label>Nombre
+                    <input type="text" placeholder="Name">
+                </label>
+            </div>
+
+            <div class="Form__Input-Container">
+                <label>Apellido
+                    <input type="text" placeholder="Last Name">
+                </label>
+            </div>
+
+            <div class="Form__Input-Container">
+                <label>E-mail
+                    <input type="text" placeholder="Email">
+                </label>
+            </div>
+
+            <div class="Form__Input-Container">
+                <label>Mensaje
+                    <textarea placeholder="Message"></textarea>
+                </label>
+            </div>
+
+            <button type="submit" class="Form__Submit-Button">Enviar</button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER SECTION -->
+
+    <footer>
+        <p>&copy; 2025 Shark Website. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
